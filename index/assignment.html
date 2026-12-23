@@ -1,0 +1,253 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tumaini Senior Secondary School</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background-color: #f4f7fb;
+            color: #333;
+        }
+
+        /* Header */
+        header {
+            background-color: #063970;
+            color: white;
+            padding: 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+        header h1 {
+            font-size: 26px;
+        }
+
+        /* Navigation buttons */
+        nav a {
+            display: inline-block;
+            color: white;
+            text-decoration: none;
+            padding: 10px 18px;
+            margin: 5px;
+            background-color: #0b5394;
+            border-radius: 5px;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            background-color: #f1c232;
+            color: black;
+        }
+
+        /* Image slideshow */
+        .slideshow {
+            width: 100%;
+            height: 420px;
+            overflow: hidden;
+            position: relative;
+        }
+
+        .slideshow img {
+            width: 100%;
+            height: 420px;
+            object-fit: cover;
+            position: absolute;
+            opacity: 0;
+            animation: changeImage 30s infinite;
+        }
+
+        .slideshow img:nth-child(1) {
+            animation-delay: 5s;
+        }
+
+        .slideshow img:nth-child(2) {
+            animation-delay: 5s;
+        }
+
+        .slideshow img:nth-child(3) {
+            animation-delay: 10s;
+        }
+
+        @keyframes changeImage {
+            0% { opacity: 0; }
+            5% { opacity: 1; }
+            30% { opacity: 1; }
+            35% { opacity: 0; }
+            100% { opacity: 0; }
+        }
+
+        /* Welcome section */
+        .welcome {
+            text-align: center;
+            padding: 50px 20px;
+        }
+
+        .welcome h2 {
+            color: #063970;
+            font-size: 32px;
+            margin-bottom: 15px;
+        }
+
+        .welcome p {
+            font-size: 17px;
+            line-height: 1.7;
+            max-width: 800px;
+            margin: auto;
+        }
+
+        .btn {
+            display: inline-block;
+            margin-top: 20px;
+            padding: 12px 25px;
+            background-color: #063970;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+        }
+
+        .btn:hover {
+            background-color: #f1c232;
+            color: black;
+        }
+
+        /* School information */
+        .sections {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            padding: 30px;
+            flex-wrap: wrap;
+        }
+
+        .card {
+            background-color: white;
+            width: 280px;
+            padding: 25px;
+            text-align: center;
+            border-radius: 10px;
+            box-shadow: 0 3px 10px #ccc;
+            border-top: solid orange;
+        }
+
+        .card h3 {
+            color: #063970;
+            margin-bottom: 15px;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #063970;
+            color: white;
+            text-align: center;
+            padding: 25px;
+            margin-top: 30px;
+        }
+
+        @media(max-width: 600px) {
+            header {
+                justify-content: center;
+                text-align: center;
+            }
+
+            .slideshow,
+            .slideshow img {
+                height: 250px;
+            }
+
+            nav {
+                margin-top: 15px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>TUMAINI SENIOR SECONDARY SCHOOL</h1>
+
+        <nav>
+            <a href="file:///C:/Users/amosg/OneDrive/Desktop/kiazi.html">Home</a>
+            <a href="#about">About</a>
+            <a href="#courses">Courses</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    
+    <div class="slideshow" id="home">
+
+        <img src="C:\Users\amosg\OneDrive\Desktop\index\images\image 1.png">
+
+        <img src="C:\Users\amosg\OneDrive\Desktop\index\images\image 2.PNG">
+
+        <img src="C:\Users\amosg\OneDrive\Desktop\index\images\image 3.PNG">
+
+        <img src="C:\Users\amosg\OneDrive\Desktop\index\images\image 4.PNG">
+
+    </div>
+
+    <section class="welcome">
+        <h2>Welcome to Tumaini Senior Scondary</h2>
+
+        <p>
+            Education is the key to success. At TSSS,
+            we provide quality education, discipline, creativity and
+            practical skills to prepare students for a successful future.
+            "together we exel"
+        </p>
+
+        <a href="#about" class="btn">Learn More</a>
+        <a href="#contact" class="btn">Apply Now</a>
+    </section>
+
+    
+    <section class="sections" id="about">
+
+        <div class="card">
+            <h3>About Our School</h3>
+            <p>
+                Our mission and vision is to create well disciplined,hard working and independent students
+            </p>
+        </div>
+
+        <div class="card" id="courses">
+            <h3>Our Courses</h3>
+            <p>
+                Mathematics, Science, Computer Studies,
+                Languages, Geography and History.
+            </p>
+        </div>
+
+        <div class="card" id="contact">
+            <h3>Contact Us</h3>
+            <p>
+                Email: hopeducation@gmail.com<br>
+                Phone: +255 700 000 000
+            </p>
+        </div>
+
+    </section>
+
+    
+    <footer>
+        <p>
+            &copy; 2026 Tumaini Schools.
+            All Rights Reserved.
+        </p>
+    </footer>
+
+</body>
+</html>
